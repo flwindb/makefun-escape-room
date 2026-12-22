@@ -12,7 +12,7 @@ camera are still online. On the desk, a terminal flickers awake
 on its own — and something on the other side of the screen has
 been waiting for you:
 
-> ……你终于醒了。("…You're finally awake.")
+> "…You finally woke up."
 
 That is 017-A, the room's resident intelligence. It gives
 directions, answers when called, and may or may not be telling
@@ -21,7 +21,7 @@ do: follow 017-A's guidance and find the emergency power supply
 — in a room where every locked drawer, dead terminal, and
 watching camera is a clue hidden in plain sight.
 
-![Waking up in Room 017](screenshots/1-wake.jpg)
+![The lights come back on in Room 017](screenshots/1-lights.jpg)
 
 ## The room
 
@@ -45,8 +45,9 @@ and locks come back to life.
   the right open your discovered clues, call 017-A for guidance,
   and toggle investigation-point hints when you are stuck.
 - **Back out:** `ESC` closes panels and returns from an
-  investigation. The top bar switches language (中文 / EN),
-  toggles sound, and restarts the session.
+  investigation. The game starts in English; the top bar
+  switches language (中文 / EN), toggles sound, and restarts
+  the session.
 
 The game is static files with no build step and no network
 requests: `game/index.html` holds the scene, synthesized sound,
@@ -69,8 +70,9 @@ cd game && python3 -m http.server 8080
   investigation hotspots, inventory, clue log, 017-A dialogue,
   sound)
 - `game/assets/room.png` — the pixel-art room artwork
-- `screenshots/` — captures of the game running: waking up,
-  investigating, the clue log, and the story moving forward
+- `screenshots/` — captures of the game running: the lights
+  restored, a clue on the shelf, the backup-mount decision,
+  and one of the chapter endings
 - `main.ts` — copies `game/` and `screenshots/` to the output
   directory and writes `dossier.json` for the bounty judge
 - `vendor/makefun-game.ts` — the make.fun kit library, vendored
